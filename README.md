@@ -16,7 +16,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/InciAbacioglu/InciAbacioglu/main/profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" />
+  <img src="https://raw.githubusercontent.com/InciAbacioglu/InciAbacioglu/main/profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" />
 </div>
 
 ---
